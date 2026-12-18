@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   keywords: ["Medassist", "gestión médica", "salud", "agenda médica"],
   authors: [{ name: "Medassist Team" }],
   icons: {
-    icon: "https://z-cdn.chatglm.cn/z-ai/static/logo.svg",
+    icon: [{ url: "/logo.svg?v=medassist-1", type: "image/svg+xml", sizes: "any" }],
   },
 };
 
